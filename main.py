@@ -1,9 +1,8 @@
 import os
 
 ENTRY = (
-    "You stood behind my chair saying 'no pressure, just watching' "
-    "for 26 minutes, then asked why the report was late. "
-    "The pressure had a name."
+    "You ran a 47-minute 'Quick Question' meeting to ask why my "
+    "calendar is all meetings, so I'm replying-all: found one."
 )
 
 
